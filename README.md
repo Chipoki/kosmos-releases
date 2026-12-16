@@ -21,4 +21,4 @@ Kosmos looks for a new version when it starts and offers it once; **File › Upd
 
 ## Network
 
-Kosmos sends nothing about your notes anywhere. It goes online only to look for updates here and, while you share a page or have joined one, to reach the sharing relays, through which everything travels end-to-end encrypted.
+On its own, Kosmos goes online only to look for updates here and, while you share a page or have joined one, to reach the sharing relays; what is shared travels through them end-to-end encrypted. Besides that, a picture in a note whose address is a web address is fetched when its page shows it, and a web link opens in your browser on Ctrl+click.
